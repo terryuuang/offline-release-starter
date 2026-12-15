@@ -1,0 +1,8 @@
+:root{color-scheme:light;font:1rem/1.55 system-ui,sans-serif;color:#18372d;background:#eef5ef}
+body{margin:0;padding:clamp(1rem,6vw,5rem)}
+main{max-width:39rem;margin:auto;background:#fff;border:1px solid #b9cec1;border-radius:1.15rem;padding:clamp(1.4rem,5vw,3.25rem)}
+h1{font-size:clamp(2.4rem,8vw,4rem);line-height:1.05;margin:.35em 0}
+.eyebrow{font-size:.75rem;font-weight:700;letter-spacing:.12em}
+dl{padding:1rem 0;border-block:1px solid #ccdcd2}
+dt{font-weight:700}dd{margin:0 0 .75rem}dd:last-child{margin:0}
+#status,.build{font-size:.9rem;color:#38554a}
